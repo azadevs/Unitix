@@ -70,9 +70,9 @@ Precision without clutter.
 
 ---
 
-## 📱 Screenshots
+## 📱 Preview
 
-_Add screenshots here._
+> Built with Material 3 Dynamic Color & Light/Dark theme support.
 
 ---
 
